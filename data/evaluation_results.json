@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "faithfulness": {
+      "mean": 5.0,
+      "scores": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "answer_relevancy": {
+      "mean": 4.5,
+      "scores": [
+        5,
+        3,
+        5,
+        5
+      ]
+    },
+    "context_relevancy": {
+      "mean": 3.5,
+      "scores": [
+        5,
+        3,
+        3,
+        3
+      ]
+    },
+    "correctness": {
+      "mean": 3.75,
+      "scores": [
+        4,
+        3,
+        5,
+        3
+      ]
+    }
+  },
+  "detailed_results": [
+    {
+      "question": "Qu'est-ce que THOT ?",
+      "expected": "THOT est un hyperviseur de mobilite developpe par Horux. Il centralise, analyse et pilote en temps reel les flux de mobilite d'un territoire.",
+      "answer": "THOT est un hyperviseur de mobilité, présenté comme la tour de contrôle de votre mobilité urbaine. Il permet de centraliser, analyser et piloter en temps réel l'ensemble des flux de mobilité d'un territoire.\n\nC'est une plateforme qui observe, comprend et agit, et qui transforme la mobilité en intelligence actionnable en fournissant des insights clairs (comme l'occupation des lignes, la régularité, ou les flux de passagers).",
+      "scores": {
+        "faithfulness": {
+          "score": 5,
+          "reason": "Toutes les informations contenues dans la réponse sont directement extraites du contexte fourni, sans aucune addition ou interprétation."
+        },
+        "answer_relevancy": {
+          "score": 5,
+          "reason": "La réponse définit parfaitement THOT comme une plateforme d'hypervision de la mobilité, explique son rôle, ses fonctions et les bénéfices qu'elle apporte de manière complète et directe."
+        },
+        "context_relevancy": {
+          "score": 5,
+          "reason": "Tous les passages sont très pertinents pour définir THOT, le décrivant comme un hyperviseur et une plateforme de mobilité urbaine, expliquant ses fonctions, ses avantages et ses utilisateurs cibles."
+        },
+        "correctness": {
+          "score": 4,
+          "reason": "La réponse générée est très complète, couvrant la définition et la fonction principale de THOT. Elle ajoute même des précisions pertinentes. Seul le nom du développeur ('Horux') mentionné dans la référence manque, ce qui est un détail mineur."
+        }
+      }
+    },
+    {
+      "question": "Quels sont les produits proposes par Horux ?",
+      "expected": "Horux propose des solutions de supervision du trafic en temps reel, de comptage de trafic, un hyperviseur de mobilite (THOT), et des equipements ITS innovants.",
+      "answer": "Selon le contexte fourni, les produits proposés par Horux sont :\n\n*   **HX System** (produit principal)\n*   **THOT** (hyperviseur)",
+      "scores": {
+        "faithfulness": {
+          "score": 5,
+          "reason": "Toutes les informations sur les produits (HX System et THOT) proviennent directement et textuellement du contexte fourni, sans aucune hallucination ni reformulation majeure."
+        },
+        "answer_relevancy": {
+          "score": 3,
+          "reason": "La réponse identifie correctement deux produits (HX System et THOT) mais est incomplète, car Horux propose d'autres produits (tels que Horux Cloud ou Horux Visitor). La mention 'Selon le contexte fourni' dans la réponse suggère une extraction partielle d'une source spécifique, mais la question posée est générale."
+        },
+        "context_relevancy": {
+          "score": 3,
+          "reason": "Le quatrième passage est très pertinent car il liste explicitement deux produits : 'HX System' et 'THOT'. Le cinquième passage est pertinent de manière générale en décrivant Horux comme développeur de 'solutions logicielles et matérielles' mais ne nomme pas de produits spécifiques. Le deuxième passage mentionne l'existence de 'nouveautés produits' sans les détailler. Les autres passages sont non pertinents."
+        },
+        "correctness": {
+          "score": 3,
+          "reason": "La réponse générée identifie correctement THOT mais regroupe les autres produits sous 'HX System' sans détailler les solutions spécifiques (supervision, comptage, équipements ITS) mentionnées dans la réponse attendue. Il manque de granularité sur ces points."
+        }
+      }
+    },
+    {
+      "question": "Ou se trouve Horux ?",
+      "expected": "Horux est basee a Paris, France, au 59 Rue de Ponthieu, 75008.",
+      "answer": "Horux se trouve à l'adresse suivante : 59 Rue de Ponthieu, 75008 Paris, France.",
+      "scores": {
+        "faithfulness": {
+          "score": 5,
+          "reason": "La réponse fournit l'adresse exacte, qui est directement présente et intégralement extraite du contexte sans aucune modification ou ajout d'information."
+        },
+        "answer_relevancy": {
+          "score": 5,
+          "reason": "La réponse fournit une adresse précise et complète, répondant directement et parfaitement à la question sur la localisation."
+        },
+        "context_relevancy": {
+          "score": 3,
+          "reason": "Un passage (le troisième) fournit l'adresse exacte de Horux, le rendant très pertinent pour la question. Les autres passages ne contiennent aucune information sur sa localisation."
+        },
+        "correctness": {
+          "score": 5,
+          "reason": "La réponse générée contient toutes les informations de localisation (adresse, code postal, ville, pays) de manière précise, alignée avec la réponse attendue."
+        }
+      }
+    },
+    {
+      "question": "Quels services propose Horux ?",
+      "expected": "Horux propose des services de supervision du trafic, comptage de trafic, hyperviseurs de mobilite et des equipements ITS pour les villes intelligentes.",
+      "answer": "Horux propose les services experts suivants pour la mobilité intelligente :\n\n*   Collecte et traitements de données\n*   Supervision en temps réel\n*   Comptages de trafic\n*   Enquêtes mobilité",
+      "scores": {
+        "faithfulness": {
+          "score": 5,
+          "reason": "Toutes les informations et la formulation proviennent directement de la section '[Page Services]' du contexte fourni."
+        },
+        "answer_relevancy": {
+          "score": 5,
+          "reason": "La réponse est directe, liste plusieurs services spécifiques et pertinents qui répondent précisément à la question posée sur les services proposés par Horux."
+        },
+        "context_relevancy": {
+          "score": 3,
+          "reason": "Les passages 3 et 4 sont très pertinents car ils décrivent directement la spécialisation d'Horux et listent plusieurs services et solutions spécifiques (HX System, THOT, collecte de données, supervision en temps réel, comptages de trafic, enquêtes mobilité). Les autres passages sont non pertinents (politique de cookies, informations de contact générales, formulaires)."
+        },
+        "correctness": {
+          "score": 3,
+          "reason": "La réponse générée mentionne la supervision et le comptage de trafic, mais omet les 'hyperviseurs de mobilité' et les 'équipements ITS' présents dans la référence. Elle ajoute également des services non listés dans la référence."
+        }
+      }
+    }
+  ]
+}

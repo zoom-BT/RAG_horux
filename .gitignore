@@ -1,0 +1,37 @@
+# Environnement Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+.env/
+
+# Variables d'environnement (secrets)
+.env
+
+# Base de données vectorielle
+chroma_db/
+
+# MLflow runs (données volumineuses)
+mlruns/
+
+# Données brutes (optionnel - décommenter si trop lourdes)
+# data/
+
+# Fichiers système
+nul
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

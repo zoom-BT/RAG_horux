@@ -1,0 +1,17 @@
+# Google Gemini SDK (LLM + Embeddings)
+google-genai
+
+# Base de données vectorielle (stocke les embeddings)
+chromadb
+
+# Scraping de sites SPA (Single Page Application)
+playwright
+
+# Parsing HTML propre
+beautifulsoup4
+
+# Gestion des variables d'environnement (.env)
+python-dotenv
+
+# Tracking des experiences ML (compare les runs d'evaluation)
+mlflow
